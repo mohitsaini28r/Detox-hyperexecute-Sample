@@ -1,0 +1,167 @@
+version: "0.2"
+user: msaini0r
+key: '********'
+testSuites: []
+pre: [bash ./lambdatest/scripts/pre-setup.sh]
+preDirectives:
+    commands: [bash ./lambdatest/scripts/pre-setup.sh]
+    maxRetries: 0
+    shell: ""
+    workingDirectory: ""
+postDirectives:
+    commands: []
+    shell: ""
+    workingDirectory: ""
+env:
+    DETOX: "true"
+    HypSimulatorMode: "true"
+jobLabel:
+    - Hyperexecute
+    - detox
+    - iOS-Simulator
+runson: mac14
+autosplit: true
+concurrency: 1
+testDiscovery:
+    command: cat ./lambdatest/discoveryIOS.txt
+    mode: static
+testDiscoveryResult:
+    - e2e:ios
+testDiscoveryResult2D:
+    - - e2e:ios
+testRunnerCommand: bash ./lambdatest/scripts/execute.sh $test
+tunnelOpts:
+    testsPerTunnel: 10
+jobID: fa611ea4-d241-4872-8435-fa6c068e08eb
+frameworkStatusOnly: true
+codeDirectory: Detox-hyperexecute
+framework:
+    name: raw
+    flags: []
+    discoveryFlags: []
+    discoveryMode: local
+    discoveryType: ""
+    runnerFlags: []
+    workingDirectory: ""
+    isTestNGXMLSuite: false
+    defaultReports: false
+    args:
+        appPath: ""
+        testSuitePath: ""
+        xcTestPlanPath: ""
+        shards:
+            mappings: []
+        filters:
+            attributes: []
+        devices:
+            - .*
+        deviceSelectionStrategy: ""
+        appId: stock
+        testSuiteAppId: ""
+        xcTestPlanId: ""
+        video: true
+        deviceLog: true
+        buildName: DetoxFramework
+        reservation: false
+        skipXMLOnRun: false
+        skipInstall: false
+        disableReleaseDevice: true
+        platformName: ios
+        isRealMobile: false
+        avoidAppLaunch: false
+        queueTimeout: 600
+        uninstallPreviousBuild: false
+        language: ""
+        locale: ""
+        preservedDevice: false
+        fixedIP: ""
+        minorOsVersion: false
+        playwrightRD: false
+        mobileDC: false
+        skipUninstallPreviousBuild: false
+        isVirtualDevice: false
+        mitmProxy: false
+        networkHar: false
+        artifacts: false
+        otherApps: []
+        customData: {}
+        smartUI: null
+        darkMode: false
+        testRemarks: false
+        autoGrantPermissions: false
+        networkLogsOptions:
+            captureContent: false
+            excludeHosts: []
+            includeHosts: []
+        enableResultBundle: false
+        enableBluetooth: false
+    additional_args: null
+    licenseKey: ""
+    userdefinediscovery: false
+    toscaArgs: null
+    version: ""
+    downloadURL: ""
+    baseCommand: ""
+cypress: false
+betaFeature:
+    setPartiallyCompletedAsCompleted: false
+testType: raw
+triggerSource: CLI
+combineTasksInMatrixMode: false
+captureScreenRecordingForScenarios: true
+maxRetriesPreSteps: 0
+triggerMode: false
+sourcePayload:
+    verifySSL: true
+collectLocalGitData: true
+dynamicAllocation: false
+appium: null
+platformConfig: null
+differentialUpload:
+    enabled: false
+    ttlHours: null
+    forcedDisabled: false
+project:
+    id: 01K4Z60FEDXH4E20R29B0G5AM7
+    name: LambdaTest Default Project
+    type: custom
+meta: {}
+alwaysRunPostSteps: false
+errorCategorizedOnFailureOnly: false
+testDiscoveryResultV3: []
+storageType: ""
+localHTTPProxy: ""
+regionConfig:
+    vm: []
+    storage:
+        region: ""
+        enabled: false
+        name: ""
+        platform: azure
+waitForArtefactsUpload: false
+unzipPayload: false
+projectpath: ""
+accessibilityJob: false
+globalPre:
+    mode: ""
+    commands: []
+    maxRetries: 0
+    shell: ""
+    workingDirectory: ""
+    completed: false
+    runson: ""
+    cache: false
+    yamlPath: null
+    type: ""
+    location: ""
+globalPost:
+    mode: ""
+    commands: []
+    shell: ""
+    workingDirectory: ""
+    completed: false
+    runson: ""
+slackChannel: ""
+whiteLabelProductTag: ""
+sprofilePath: ""
+ltOptions: {}

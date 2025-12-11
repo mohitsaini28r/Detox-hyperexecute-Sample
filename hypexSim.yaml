@@ -1,0 +1,30 @@
+autosplit: true
+concurrency: 1
+captureScreenRecordingForScenarios: true
+
+env:
+  DETOX: true 
+
+framework:
+    name: raw
+    args:
+        buildName: DetoxFramework
+        deviceLogs: true
+        devices: [".*"]
+        disableReleaseDevice: true
+        isRealMobile: false
+        platformName: ios
+        appId: stock
+        queueTimeout: 600
+        video: true
+
+frameworkStatusOnly: true
+jobLabel: ['Hyperexecute','detox', 'iOS-Simulator']
+pre:
+    - bash ./lambdatest/scripts/pre-setup.sh
+runson: ios       
+testDiscovery:
+    command: cat ./lambdatest/discoveryIOS.txt 
+    mode: static 
+testRunnerCommand: bash ./lambdatest/scripts/execute.sh $test
+version: "0.2"

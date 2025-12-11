@@ -1,0 +1,268 @@
+{"level":"debug","time":"2025-12-10T18:29:10.640+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2025-12-10T18:29:11.341+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.317} "}
+{"level":"info","time":"2025-12-10T18:29:11.341+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KC45G663BMED0K247JE8GWW2 \n"}
+{"level":"debug","time":"2025-12-10T18:29:13.264+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2025-12-10T18:29:13.264+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2025-12-10T18:29:13.265+0530","caller":"yamlconfigmanager/setup.go:726","msg":"Custom location for .hyperexecute.yaml specified. Using: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexRDAndroid.yaml"}
+{"level":"debug","time":"2025-12-10T18:29:13.265+0530","caller":"yamlconfigmanager/setup.go:118","msg":"using hyperexecute config from : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexRDAndroid.yaml"}
+{"level":"debug","time":"2025-12-10T18:29:14.939+0530","caller":"yamlconfigmanager/setup.go:2139","msg":"Autodetecting test type in files of path : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute"}
+{"level":"debug","time":"2025-12-10T18:29:14.941+0530","caller":"yamlconfigmanager/setup.go:548","msg":"Tunnel: false"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:902","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:703","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:763","msg":"Runson:    \u001b[36mandroid\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:771","msg":"Concurrency:    \u001b[36m1\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:788","msg":"Framework:"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:789","msg":"    Name:    \u001b[36mraw\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:806","msg":"    Discovery Mode:    \u001b[36mlocal\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:824","msg":"    discoveryType:    \u001b[36m\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:14.941+0530","caller":"models/HypertestYamlConfig.go:915","msg":""}
+{"level":"debug","time":"2025-12-10T18:29:14.941+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2025-12-10T18:29:14.941+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2025-12-10T18:29:17.111+0530","caller":"frameworks/framework.go:62","msg":"version: 0.2"}
+{"level":"info","time":"2025-12-10T18:29:17.112+0530","caller":"raw/raw.go:133","msg":"Using app with unique id - "}
+{"level":"debug","time":"2025-12-10T18:29:17.112+0530","caller":"testdiscoverer/discoverer.go:274","msg":"Running discovery command: {cat ./lambdatest/discovery.txt []}"}
+{"level":"debug","time":"2025-12-10T18:29:17.112+0530","caller":"testdiscoverer/discoverer.go:84","msg":"Test Discovery Command: cat ./lambdatest/discovery.txt"}
+{"level":"info","time":"2025-12-10T18:29:17.195+0530","caller":"testdiscoverer/discoverer.go:140","msg":"\u001b[4m\u001b[1m\u001b[97mTest Discovery Result: 1\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2025-12-10T18:29:17.195+0530","caller":"testdiscoverer/discoverer.go:141","msg":"    \u001b[2mtest:lambdatest-android\u001b[22m\n"}
+{"level":"info","time":"2025-12-10T18:29:17.195+0530","caller":"core/lifecycle.go:347","msg":"Total tests discovered: 1"}
+{"level":"debug","time":"2025-12-10T18:29:18.100+0530","caller":"core/lifecycle.go:527","msg":"Job ID: 14bdb2c9-6369-4338-b684-cdd079ff358c"}
+{"level":"debug","time":"2025-12-10T18:29:18.100+0530","caller":"core/lifecycle.go:530","msg":"User - msaini0r, triggered job with ID 14bdb2c9-6369-4338-b684-cdd079ff358c from CLI"}
+{"level":"debug","time":"2025-12-10T18:29:18.100+0530","caller":"core/lifecycle.go:533","msg":"User has provided raw as test type for the job with ID 14bdb2c9-6369-4338-b684-cdd079ff358c"}
+{"level":"debug","time":"2025-12-10T18:29:18.100+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2025-12-10T18:29:18.100+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2025-12-10T18:29:18.102+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2025-12-10T18:29:18.102+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute"}
+{"level":"debug","time":"2025-12-10T18:29:18.647+0530","caller":"storage/azure.go:59","msg":"Payload size: 23.29 kB, source path /var/folders/qr/2n5f3qy52s7c21vf6qp7h3lh0000gr/T/git.diff"}
+{"level":"debug","time":"2025-12-10T18:29:18.647+0530","caller":"utils/azcopy.go:143","msg":"Downloading dependency binary ..................."}
+{"level":"debug","time":"2025-12-10T18:29:19.020+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 30.70 MB"}
+{"level":"debug","time":"2025-12-10T18:29:19.020+0530","caller":"core/lifecycle.go:694","msg":"Archive location: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-14bdb2c9-6369-4338-b684-cdd079ff358c.zip\n"}
+{"level":"debug","time":"2025-12-10T18:29:19.020+0530","caller":"storage/azure.go:59","msg":"Payload size: 30.70 MB, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-14bdb2c9-6369-4338-b684-cdd079ff358c.zip"}
+{"level":"debug","time":"2025-12-10T18:29:19.132+0530","caller":"utils/azcopy.go:100","msg":"Downloading dependency to upload files"}
+{"level":"debug","time":"2025-12-10T18:29:19.144+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"info","time":"2025-12-10T18:29:23.989+0530","caller":"utils/azcopy.go:118","msg":"\u001b[91m\u001b[32m✔\u001b[0m Dependency binary downloaded successfully\u001b[0m"}
+{"level":"debug","time":"2025-12-10T18:29:23.990+0530","caller":"utils/azcopy.go:194","msg":"returning from fallback"}
+{"level":"debug","time":"2025-12-10T18:29:26.349+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0931\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2025-12-10T18:29:26.349+0530","caller":"storage/azure.go:116","msg":"File: /var/folders/qr/2n5f3qy52s7c21vf6qp7h3lh0000gr/T/git.diff upload completed in 7.701853083s"}
+{"level":"debug","time":"2025-12-10T18:29:38.375+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 11.0012\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 23.9835\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 18.9969\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 24.7707\r18.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 25.544\r72.7 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 18.4798\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.2334\n, stderr: "}
+{"level":"info","time":"2025-12-10T18:29:38.376+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-14bdb2c9-6369-4338-b684-cdd079ff358c.zip upload completed in 19.355410959s"}
+{"level":"debug","time":"2025-12-10T18:29:38.376+0530","caller":"receptionmanager/setup.go:271","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2025-12-10T18:29:38.376+0530","caller":"receptionmanager/setup.go:300","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2025-12-10T18:29:38.376+0530","caller":"receptionmanager/setup.go:185","msg":"Uploading yaml : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2025-12-10T18:29:38.376+0530","caller":"storage/azure.go:59","msg":"Payload size: 3.80 kB, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2025-12-10T18:29:40.428+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0152\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2025-12-10T18:29:40.428+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml upload completed in 2.052253458s"}
+{"level":"debug","time":"2025-12-10T18:29:40.429+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-14bdb2c9-6369-4338-b684-cdd079ff358c.zip\n"}
+{"level":"debug","time":"2025-12-10T18:29:40.430+0530","caller":"storage/azure.go:59","msg":"Payload size: 1.32 kB, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/mask-14bdb2c9-6369-4338-b684-cdd079ff358c.yaml"}
+{"level":"debug","time":"2025-12-10T18:29:42.477+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0053\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2025-12-10T18:29:42.477+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/mask-14bdb2c9-6369-4338-b684-cdd079ff358c.yaml upload completed in 2.047464459s"}
+{"level":"debug","time":"2025-12-10T18:29:44.629+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2789654-1765371583360738587JWV"}
+{"level":"debug","time":"2025-12-10T18:29:44.629+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2789654-1765371583360738587JWV"}
+{"level":"info","time":"2025-12-10T18:29:48.216+0530","caller":"jobmanager/sse_setup.go:84","msg":"\nJob \u001b[1m\u001b[4m14bdb2c9-6369-4338-b684-cdd079ff358c\u001b[24m\u001b[22m has started \u001b[97mRUNNING\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:29:48.216+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=14bdb2c9-6369-4338-b684-cdd079ff358c\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2025-12-10T18:31:09.055+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:31:40.456+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:32:11.987+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:32:43.393+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:32:44.063+0530","caller":"events/manager.go:279","msg":"SSE connection completed. Reconnecting!!"}
+{"level":"debug","time":"2025-12-10T18:32:45.125+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2025-12-10T18:33:14.802+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:33:46.242+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:34:17.673+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:34:49.070+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:34:50.133+0530","caller":"events/manager.go:279","msg":"SSE connection completed. Reconnecting!!"}
+{"level":"debug","time":"2025-12-10T18:34:51.582+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2025-12-10T18:35:20.724+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:35:52.141+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:36:23.539+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:36:54.936+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 14bdb2c9-6369-4338-b684-cdd079ff358c. Fetching from APIs"}
+{"level":"debug","time":"2025-12-10T18:36:56.628+0530","caller":"events/manager.go:279","msg":"SSE connection completed. Reconnecting!!"}
+{"level":"debug","time":"2025-12-10T18:36:57.958+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"info","time":"2025-12-10T18:37:20.146+0530","caller":"jobmanager/sse_setup.go:86","msg":"\nJob \u001b[1m\u001b[4m14bdb2c9-6369-4338-b684-cdd079ff358c\u001b[24m\u001b[22m has \u001b[101m FAILED \u001b[0m"}
+{"level":"info","time":"2025-12-10T18:37:20.146+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=14bdb2c9-6369-4338-b684-cdd079ff358c\u001b[0m\u001b[24m\n"}
+{"level":"error","time":"2025-12-10T18:37:20.147+0530","caller":"jobmanager/sse_setup.go:121","msg":"2025-12-10T18:29:09+05:30    error    \u001b[91mERR::JOB::STS\u001b[0m     Job failed!"}
+{"level":"debug","time":"2025-12-10T18:37:20.147+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2025-12-10T18:37:20.147+0530","caller":"jobmanager/sse_setup.go:147","msg":"\n Job Labels: \u001b[103m\u001b[1m\u001b[30mHyperexecute\u001b[0m\u001b[22m\u001b[0m  \u001b[103m\u001b[1m\u001b[30mdetox\u001b[0m\u001b[22m\u001b[0m  \u001b[103m\u001b[1m\u001b[30mAndroid-RealDevice\u001b[0m\u001b[22m\u001b[0m "}
+{"level":"info","time":"2025-12-10T18:37:20.147+0530","caller":"jobmanager/sse_setup.go:149","msg":" ID: 14bdb2c9-6369-4338-b684-cdd079ff358c\n Status: \u001b[101m FAILED \u001b[0m\n Remark: Job failed as encountered a Test level failure\n OrgID: 2789654\n Created: 2025-12-10 12:59:17 +0000 UTC\n Updated: 2025-12-10 13:07:17 +0000 UTC\n global timeout: 90\n testsuite timeout: 90\n retry on failure: false\n start time: 2025-12-10 12:59:46 +0000 UTC\n end time: 2025-12-10 13:07:17 +0000 UTC\n duration: 7m31s"}
+{"level":"info","time":"2025-12-10T18:37:20.147+0530","caller":"jobmanager/sse_setup.go:155","msg":"\n\nTask status\n"}
+{"level":"info","time":"2025-12-10T18:37:20.147+0530","caller":"jobmanager/sse_setup.go:161","msg":" ID: HYPL-2789654-1765371583360738587JWV\n Status: failed\n Remark: Job failed as encountered a Test level failure\n Created: 2025-12-10 12:59:43 +0000 UTC\n Updated: 2025-12-10 13:07:17 +0000 UTC\n context: {\"_jobId\": \"14bdb2c9-6369-4338-b684-cdd079ff358c\", \"_taskId\": \"HYPL-2789654-1765371583360738587JWV\", \"_sanctumIntent\": \"hyperexecute-linux\", \"_adbEspressoSupport\": \"true\", \"_whiteLabelProductTag\": \"\"}\n tunnel name: \n os: linux\n start time: 2025-12-10 12:59:46 +0000 UTC\n end time: 2025-12-10 13:07:17 +0000 UTC\n duration: 7m31s"}
+{"level":"info","time":"2025-12-10T18:37:20.148+0530","caller":"jobmanager/sse_setup.go:166","msg":"\n"}
+{"level":"info","time":"2025-12-10T18:37:20.148+0530","caller":"core/lifecycle.go:811","msg":"taskId:HYPL-2789654-1765371583360738587JWV has failed with remark: Job failed as encountered a Test level failure\n"}
+{"level":"info","time":"2025-12-10T18:37:20.824+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n\u001b[101m FAILED \u001b[0m\n"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mTest Execution Time\u001b[22m:                  \u001b[91m6m10s\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mJob Duration Time\u001b[22m:                    7m31s"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mTotal Tasks\u001b[22m:                          1"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mCumulative Time Consumed\u001b[22m:             7m31s"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mTotal Stages\u001b[22m:                         3"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass discovery stage percentage\u001b[22m:      100.00%"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed discovery stage percentage\u001b[22m:    0.00%"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass pre stage percentage\u001b[22m:            \u001b[92m100.00%\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed pre stage percentage\u001b[22m:          0.00%"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass test stage percentage\u001b[22m:           0.00%"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed test stage percentage\u001b[22m:         \u001b[91m100.00%\u001b[0m"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mPass post stage percentage\u001b[22m:           0.00%"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed post stage percentage\u001b[22m:         0.00%"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    \u001b[1mFailed Tasks\u001b[22m:                         1"}
+{"level":"info","time":"2025-12-10T18:37:20.825+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"info","time":"2025-12-10T18:37:20.826+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2025-12-10T18:37:20.826+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"debug","time":"2025-12-10T18:37:20.826+0530","caller":"core/lifecycle.go:918","msg":"Context canceled"}
+{"level":"info","time":"2025-12-10T18:37:20.826+0530","caller":"core/lifecycle.go:921","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"error","time":"2025-12-10T18:37:20.826+0530","caller":"core/lifecycle.go:924","msg":"2025-12-10T18:29:09+05:30    error    Exiting with error: Failed tasks found."}
+{"level":"info","time":"2025-12-10T18:37:20.826+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=14bdb2c9-6369-4338-b684-cdd079ff358c\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2025-12-10T18:37:20.826+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2025-12-10T18:37:20.826+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2025-12-10T18:37:20.826+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2025-12-10T18:37:20.826+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2025-12-10T18:37:20.826+0530","caller":"cmd/bin.go:400","msg":"Exiting application due to error Failed tasks found."}
+{"level":"debug","time":"2025-12-10T19:10:37.714+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2025-12-10T19:10:38.467+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.317} "}
+{"level":"info","time":"2025-12-10T19:10:38.467+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KC47W2XM20J47A6FWGZNHRJK \n"}
+{"level":"debug","time":"2025-12-10T19:10:40.648+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2025-12-10T19:10:40.648+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2025-12-10T19:10:40.648+0530","caller":"yamlconfigmanager/setup.go:726","msg":"Custom location for .hyperexecute.yaml specified. Using: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexRDAndroid.yaml"}
+{"level":"debug","time":"2025-12-10T19:10:40.649+0530","caller":"yamlconfigmanager/setup.go:118","msg":"using hyperexecute config from : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexRDAndroid.yaml"}
+{"level":"debug","time":"2025-12-10T19:10:42.433+0530","caller":"yamlconfigmanager/setup.go:2139","msg":"Autodetecting test type in files of path : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute"}
+{"level":"debug","time":"2025-12-10T19:10:42.435+0530","caller":"yamlconfigmanager/setup.go:548","msg":"Tunnel: false"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:902","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:703","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:763","msg":"Runson:    \u001b[36mandroid\u001b[0m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:771","msg":"Concurrency:    \u001b[36m1\u001b[0m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:788","msg":"Framework:"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:789","msg":"    Name:    \u001b[36mraw\u001b[0m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:806","msg":"    Discovery Mode:    \u001b[36mlocal\u001b[0m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:824","msg":"    discoveryType:    \u001b[36m\u001b[0m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2025-12-10T19:10:42.435+0530","caller":"models/HypertestYamlConfig.go:915","msg":""}
+{"level":"debug","time":"2025-12-10T19:10:42.435+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2025-12-10T19:10:42.435+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2025-12-10T19:10:42.971+0530","caller":"cmd/bin.go:369","msg":"main: received C-c - attempting graceful shutdown ...."}
+{"level":"debug","time":"2025-12-10T19:10:42.971+0530","caller":"cmd/bin.go:370","msg":"Sending abort job signal to sentinel"}
+{"level":"debug","time":"2025-12-11T18:42:35.569+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2025-12-11T18:42:36.363+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.317} "}
+{"level":"info","time":"2025-12-11T18:42:36.363+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KC6RNF8TYM00XVYJB7FHPGWB \n"}
+{"level":"debug","time":"2025-12-11T18:42:38.305+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2025-12-11T18:42:38.306+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2025-12-11T18:42:38.307+0530","caller":"yamlconfigmanager/setup.go:726","msg":"Custom location for .hyperexecute.yaml specified. Using: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexSim.yaml"}
+{"level":"debug","time":"2025-12-11T18:42:38.307+0530","caller":"yamlconfigmanager/setup.go:118","msg":"using hyperexecute config from : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexSim.yaml"}
+{"level":"debug","time":"2025-12-11T18:42:39.927+0530","caller":"yamlconfigmanager/setup.go:2139","msg":"Autodetecting test type in files of path : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute"}
+{"level":"debug","time":"2025-12-11T18:42:39.928+0530","caller":"yamlconfigmanager/setup.go:548","msg":"Tunnel: false"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:902","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:703","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:763","msg":"Runson:    \u001b[36mios\u001b[0m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:771","msg":"Concurrency:    \u001b[36m1\u001b[0m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:788","msg":"Framework:"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:789","msg":"    Name:    \u001b[36mraw\u001b[0m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:806","msg":"    Discovery Mode:    \u001b[36mlocal\u001b[0m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:824","msg":"    discoveryType:    \u001b[36m\u001b[0m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2025-12-11T18:42:39.928+0530","caller":"models/HypertestYamlConfig.go:915","msg":""}
+{"level":"debug","time":"2025-12-11T18:42:39.928+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2025-12-11T18:42:39.928+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2025-12-11T18:42:42.265+0530","caller":"frameworks/framework.go:62","msg":"version: 0.2"}
+{"level":"info","time":"2025-12-11T18:42:42.265+0530","caller":"raw/raw.go:133","msg":"Using app with unique id - stock"}
+{"level":"debug","time":"2025-12-11T18:42:42.265+0530","caller":"testdiscoverer/discoverer.go:274","msg":"Running discovery command: {cat ./lambdatest/discoveryIOS.txt []}"}
+{"level":"debug","time":"2025-12-11T18:42:42.265+0530","caller":"testdiscoverer/discoverer.go:84","msg":"Test Discovery Command: cat ./lambdatest/discoveryIOS.txt"}
+{"level":"info","time":"2025-12-11T18:42:42.283+0530","caller":"testdiscoverer/discoverer.go:140","msg":"\u001b[4m\u001b[1m\u001b[97mTest Discovery Result: 1\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2025-12-11T18:42:42.283+0530","caller":"testdiscoverer/discoverer.go:141","msg":"    \u001b[2me2e:ios\u001b[22m\n"}
+{"level":"info","time":"2025-12-11T18:42:42.283+0530","caller":"core/lifecycle.go:347","msg":"Total tests discovered: 1"}
+{"level":"debug","time":"2025-12-11T18:42:43.292+0530","caller":"core/lifecycle.go:527","msg":"Job ID: 7a07ebf5-8a02-4d04-a1db-1c15de3bd325"}
+{"level":"debug","time":"2025-12-11T18:42:43.292+0530","caller":"core/lifecycle.go:530","msg":"User - msaini0r, triggered job with ID 7a07ebf5-8a02-4d04-a1db-1c15de3bd325 from CLI"}
+{"level":"debug","time":"2025-12-11T18:42:43.292+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2025-12-11T18:42:43.293+0530","caller":"core/lifecycle.go:533","msg":"User has provided raw as test type for the job with ID 7a07ebf5-8a02-4d04-a1db-1c15de3bd325"}
+{"level":"debug","time":"2025-12-11T18:42:43.293+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2025-12-11T18:42:43.293+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2025-12-11T18:42:43.293+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute"}
+{"level":"debug","time":"2025-12-11T18:42:43.998+0530","caller":"storage/azure.go:59","msg":"Payload size: 23.29 kB, source path /var/folders/qr/2n5f3qy52s7c21vf6qp7h3lh0000gr/T/git.diff"}
+{"level":"debug","time":"2025-12-11T18:42:44.354+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 30.70 MB"}
+{"level":"debug","time":"2025-12-11T18:42:44.354+0530","caller":"core/lifecycle.go:694","msg":"Archive location: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-7a07ebf5-8a02-4d04-a1db-1c15de3bd325.zip\n"}
+{"level":"debug","time":"2025-12-11T18:42:44.355+0530","caller":"storage/azure.go:59","msg":"Payload size: 30.70 MB, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-7a07ebf5-8a02-4d04-a1db-1c15de3bd325.zip"}
+{"level":"debug","time":"2025-12-11T18:42:44.619+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2025-12-11T18:42:46.577+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0931\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2025-12-11T18:42:46.577+0530","caller":"storage/azure.go:116","msg":"File: /var/folders/qr/2n5f3qy52s7c21vf6qp7h3lh0000gr/T/git.diff upload completed in 2.578740333s"}
+{"level":"debug","time":"2025-12-11T18:43:00.908+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 12.5772\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 31.4542\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 42.591 \r27.3 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 23.0604\r54.6 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 5.8966 \r82.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 4.8454\r82.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.3491\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                               \nTotal time taken to upload(min) :0.2668\n, stderr: "}
+{"level":"info","time":"2025-12-11T18:43:00.908+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-7a07ebf5-8a02-4d04-a1db-1c15de3bd325.zip upload completed in 16.553415166s"}
+{"level":"debug","time":"2025-12-11T18:43:00.908+0530","caller":"receptionmanager/setup.go:271","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2025-12-11T18:43:00.908+0530","caller":"receptionmanager/setup.go:300","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2025-12-11T18:43:00.909+0530","caller":"receptionmanager/setup.go:185","msg":"Uploading yaml : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2025-12-11T18:43:00.909+0530","caller":"storage/azure.go:59","msg":"Payload size: 3.79 kB, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2025-12-11T18:43:02.947+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0152\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2025-12-11T18:43:02.947+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml upload completed in 2.037875542s"}
+{"level":"debug","time":"2025-12-11T18:43:02.948+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-7a07ebf5-8a02-4d04-a1db-1c15de3bd325.zip\n"}
+{"level":"debug","time":"2025-12-11T18:43:02.949+0530","caller":"storage/azure.go:59","msg":"Payload size: 686 B, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/mask-7a07ebf5-8a02-4d04-a1db-1c15de3bd325.yaml"}
+{"level":"debug","time":"2025-12-11T18:43:06.989+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0027\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                              \nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2025-12-11T18:43:06.989+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/mask-7a07ebf5-8a02-4d04-a1db-1c15de3bd325.yaml upload completed in 4.040074334s"}
+{"level":"debug","time":"2025-12-11T18:43:08.179+0530","caller":"core/lifecycle.go:836","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2025-12-11T18:43:08.179+0530","caller":"core/lifecycle.go:918","msg":"Context canceled"}
+{"level":"info","time":"2025-12-11T18:43:08.179+0530","caller":"core/lifecycle.go:921","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"info","time":"2025-12-11T18:43:08.179+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2025-12-11T18:43:08.179+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2025-12-11T18:43:08.179+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=7a07ebf5-8a02-4d04-a1db-1c15de3bd325\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2025-12-11T18:43:08.179+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2025-12-11T18:43:08.179+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2025-12-11T18:43:08.179+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2025-12-11T18:43:08.179+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2025-12-11T19:08:45.897+0530","caller":"cmd/bin.go:145","msg":"cli os: darwin, cli arch: arm64"}
+{"level":"debug","time":"2025-12-11T19:08:46.545+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.317} "}
+{"level":"info","time":"2025-12-11T19:08:46.545+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KC6T5CPKJDZEP8F3ERFBMXWR \n"}
+{"level":"debug","time":"2025-12-11T19:08:48.527+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2025-12-11T19:08:48.528+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2025-12-11T19:08:48.528+0530","caller":"yamlconfigmanager/setup.go:726","msg":"Custom location for .hyperexecute.yaml specified. Using: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexSim.yaml"}
+{"level":"debug","time":"2025-12-11T19:08:48.528+0530","caller":"yamlconfigmanager/setup.go:118","msg":"using hyperexecute config from : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hypexSim.yaml"}
+{"level":"debug","time":"2025-12-11T19:08:50.128+0530","caller":"yamlconfigmanager/setup.go:2139","msg":"Autodetecting test type in files of path : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute"}
+{"level":"debug","time":"2025-12-11T19:08:50.129+0530","caller":"yamlconfigmanager/setup.go:548","msg":"Tunnel: false"}
+{"level":"info","time":"2025-12-11T19:08:50.129+0530","caller":"models/HypertestYamlConfig.go:902","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2025-12-11T19:08:50.129+0530","caller":"models/HypertestYamlConfig.go:703","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2025-12-11T19:08:50.129+0530","caller":"models/HypertestYamlConfig.go:763","msg":"Runson:    \u001b[36mios\u001b[0m"}
+{"level":"info","time":"2025-12-11T19:08:50.129+0530","caller":"models/HypertestYamlConfig.go:771","msg":"Concurrency:    \u001b[36m1\u001b[0m"}
+{"level":"info","time":"2025-12-11T19:08:50.129+0530","caller":"models/HypertestYamlConfig.go:788","msg":"Framework:"}
+{"level":"info","time":"2025-12-11T19:08:50.129+0530","caller":"models/HypertestYamlConfig.go:789","msg":"    Name:    \u001b[36mraw\u001b[0m"}
+{"level":"info","time":"2025-12-11T19:08:50.129+0530","caller":"models/HypertestYamlConfig.go:806","msg":"    Discovery Mode:    \u001b[36mlocal\u001b[0m"}
+{"level":"info","time":"2025-12-11T19:08:50.130+0530","caller":"models/HypertestYamlConfig.go:824","msg":"    discoveryType:    \u001b[36m\u001b[0m"}
+{"level":"info","time":"2025-12-11T19:08:50.130+0530","caller":"models/HypertestYamlConfig.go:835","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2025-12-11T19:08:50.130+0530","caller":"models/HypertestYamlConfig.go:915","msg":""}
+{"level":"debug","time":"2025-12-11T19:08:50.130+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2025-12-11T19:08:50.130+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2025-12-11T19:08:52.260+0530","caller":"frameworks/framework.go:62","msg":"version: 0.2"}
+{"level":"info","time":"2025-12-11T19:08:52.260+0530","caller":"raw/raw.go:133","msg":"Using app with unique id - stock"}
+{"level":"debug","time":"2025-12-11T19:08:52.260+0530","caller":"testdiscoverer/discoverer.go:274","msg":"Running discovery command: {cat ./lambdatest/discoveryIOS.txt []}"}
+{"level":"debug","time":"2025-12-11T19:08:52.260+0530","caller":"testdiscoverer/discoverer.go:84","msg":"Test Discovery Command: cat ./lambdatest/discoveryIOS.txt"}
+{"level":"info","time":"2025-12-11T19:08:52.279+0530","caller":"testdiscoverer/discoverer.go:140","msg":"\u001b[4m\u001b[1m\u001b[97mTest Discovery Result: 1\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2025-12-11T19:08:52.279+0530","caller":"testdiscoverer/discoverer.go:141","msg":"    \u001b[2me2e:ios\u001b[22m\n"}
+{"level":"info","time":"2025-12-11T19:08:52.279+0530","caller":"core/lifecycle.go:347","msg":"Total tests discovered: 1"}
+{"level":"debug","time":"2025-12-11T19:08:53.310+0530","caller":"core/lifecycle.go:527","msg":"Job ID: fa611ea4-d241-4872-8435-fa6c068e08eb"}
+{"level":"debug","time":"2025-12-11T19:08:53.310+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2025-12-11T19:08:53.310+0530","caller":"core/lifecycle.go:530","msg":"User - msaini0r, triggered job with ID fa611ea4-d241-4872-8435-fa6c068e08eb from CLI"}
+{"level":"debug","time":"2025-12-11T19:08:53.310+0530","caller":"core/lifecycle.go:533","msg":"User has provided raw as test type for the job with ID fa611ea4-d241-4872-8435-fa6c068e08eb"}
+{"level":"debug","time":"2025-12-11T19:08:53.310+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2025-12-11T19:08:53.311+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2025-12-11T19:08:53.311+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute"}
+{"level":"debug","time":"2025-12-11T19:08:53.855+0530","caller":"storage/azure.go:59","msg":"Payload size: 23.71 kB, source path /var/folders/qr/2n5f3qy52s7c21vf6qp7h3lh0000gr/T/git.diff"}
+{"level":"debug","time":"2025-12-11T19:08:54.302+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 30.70 MB"}
+{"level":"debug","time":"2025-12-11T19:08:54.302+0530","caller":"core/lifecycle.go:694","msg":"Archive location: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-fa611ea4-d241-4872-8435-fa6c068e08eb.zip\n"}
+{"level":"debug","time":"2025-12-11T19:08:54.303+0530","caller":"storage/azure.go:59","msg":"Payload size: 30.70 MB, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-fa611ea4-d241-4872-8435-fa6c068e08eb.zip"}
+{"level":"debug","time":"2025-12-11T19:08:54.344+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2025-12-11T19:08:56.426+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0948\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2025-12-11T19:08:56.426+0530","caller":"storage/azure.go:116","msg":"File: /var/folders/qr/2n5f3qy52s7c21vf6qp7h3lh0000gr/T/git.diff upload completed in 2.571631292s"}
+{"level":"debug","time":"2025-12-11T19:09:06.857+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 11.5317\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 30.2614\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 51.3579\r18.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 17.9558\r18.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 9.1713 \r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.4902\nTotal time taken to upload(min) :0.2001\n, stderr: "}
+{"level":"info","time":"2025-12-11T19:09:06.857+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-fa611ea4-d241-4872-8435-fa6c068e08eb.zip upload completed in 12.554841584s"}
+{"level":"debug","time":"2025-12-11T19:09:06.858+0530","caller":"receptionmanager/setup.go:271","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2025-12-11T19:09:06.858+0530","caller":"receptionmanager/setup.go:300","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2025-12-11T19:09:06.858+0530","caller":"receptionmanager/setup.go:185","msg":"Uploading yaml : /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2025-12-11T19:09:06.858+0530","caller":"storage/azure.go:59","msg":"Payload size: 3.75 kB, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2025-12-11T19:09:08.900+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.015\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2025-12-11T19:09:08.900+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/.updatedhyperexecute.yaml upload completed in 2.042253292s"}
+{"level":"debug","time":"2025-12-11T19:09:08.902+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/hyperexecute-code-fa611ea4-d241-4872-8435-fa6c068e08eb.zip\n"}
+{"level":"debug","time":"2025-12-11T19:09:08.902+0530","caller":"storage/azure.go:59","msg":"Payload size: 688 B, source path /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/mask-fa611ea4-d241-4872-8435-fa6c068e08eb.yaml"}
+{"level":"debug","time":"2025-12-11T19:09:10.945+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0028\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2025-12-11T19:09:10.945+0530","caller":"storage/azure.go:116","msg":"File: /Users/mohitsaini/Desktop/hyperexecute-touchstone/Detox-hyperexecute/mask-fa611ea4-d241-4872-8435-fa6c068e08eb.yaml upload completed in 2.042932292s"}
+{"level":"debug","time":"2025-12-11T19:09:11.999+0530","caller":"core/lifecycle.go:836","msg":"Job progress won't be tracked as no-track flag is set true"}
+{"level":"debug","time":"2025-12-11T19:09:11.999+0530","caller":"core/lifecycle.go:918","msg":"Context canceled"}
+{"level":"info","time":"2025-12-11T19:09:11.999+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"info","time":"2025-12-11T19:09:12.000+0530","caller":"core/lifecycle.go:921","msg":"\u001b[2mStopping pipeline gracefully\u001b[22m"}
+{"level":"debug","time":"2025-12-11T19:09:12.000+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2025-12-11T19:09:12.000+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: \u001b[4m\u001b[34mhttps://hyperexecute.lambdatest.com/hyperexecute/task?jobId=fa611ea4-d241-4872-8435-fa6c068e08eb\u001b[0m\u001b[24m\n"}
+{"level":"debug","time":"2025-12-11T19:09:12.000+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2025-12-11T19:09:12.000+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2025-12-11T19:09:12.000+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2025-12-11T19:09:12.000+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
